@@ -1,0 +1,9 @@
+{
+  "name": "account-book-frontend",
+  "version": "1.0.0",
+  "dependencies": {
+    "pinia": "^3.0.4",
+    "uview-ui": "^2.0.36",
+    "vue": "^3.4.0"
+  }
+}
